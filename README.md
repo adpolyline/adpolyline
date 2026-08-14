@@ -18,11 +18,17 @@ Everything published here is a byproduct of that work: tools built because we ne
 
 ---
 
-### 🛠 Tools
+### 🖥 Desktop apps
 
 | | |
 |---|---|
 | 🔄 **[Convertivo](https://github.com/adpolyline/Convertivo)** | Free offline Windows unit converter — length, area, volume, weight, temp, slope, angles & more. Feet-and-inches with fractional support, side-by-side Imperial/Metric, no install, no account. |
+| 🖼 **[HEIC Converter Pro](https://github.com/adpolyline/HEIC-Converter-Pro)** | Free offline batch converter for iPhone HEIC/HEIF photos → PNG, JPEG, WebP, TIFF, or BMP. Drag-and-drop, EXIF preserved, thumbnail previews. Nothing leaves your computer. |
+
+### 🌐 Web tools
+
+| | |
+|---|---|
 | 📍 **[Zoning Info Finder](https://adpolyline.com/zoning-finder)** | Type a civic address in Toronto, Markham, Mississauga, or Hamilton — get zone designation, permitted uses, setbacks, and by-law references straight from city GIS. Seconds, not weekends. |
 | 📐 **[Ontario Building Code Tools](https://adpolyline.com/obc-tools)** | Professional calculators citing OBC 2024 tables — SB-1/SB-12/SB-10 climate & thermal, glazing limits with bilinear interpolation, and residential natural light sizing. |
 | 🏠 **[Homeowner Tools](https://adpolyline.com/homeowner-tools)** | The same code questions, answered in plain language for people who aren't designers. |
