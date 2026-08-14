@@ -23,9 +23,9 @@ Everything published here is a byproduct of that work: tools built because we ne
 | | |
 |---|---|
 | 🔄 **[Convertivo](https://github.com/adpolyline/Convertivo)** | Free offline Windows unit converter — length, area, volume, weight, temp, slope, angles & more. Feet-and-inches with fractional support, side-by-side Imperial/Metric, no install, no account. |
-| 📍 **[Zoning Info Finder]([https://adpolyline.com/](https://adpolyline.com/zoning-finder))** | Type a civic address in Toronto, Markham, Mississauga, or Hamilton — get zone designation, permitted uses, setbacks, and by-law references straight from city GIS. Seconds, not weekends. |
-| 📐 **[Ontario Building Code Tools]([https://adpolyline.com/](https://adpolyline.com/obc-tools))** | Professional calculators citing OBC 2024 tables — SB-1/SB-12/SB-10 climate & thermal, glazing limits with bilinear interpolation, and residential natural light sizing. |
-| 🏠 **[Homeowner Tools]([https://adpolyline.com/](https://adpolyline.com/homeowner-tools))** | The same code questions, answered in plain language for people who aren't designers. |
+| 📍 **[Zoning Info Finder](https://adpolyline.com/zoning-finder)** | Type a civic address in Toronto, Markham, Mississauga, or Hamilton — get zone designation, permitted uses, setbacks, and by-law references straight from city GIS. Seconds, not weekends. |
+| 📐 **[Ontario Building Code Tools](https://adpolyline.com/obc-tools)** | Professional calculators citing OBC 2024 tables — SB-1/SB-12/SB-10 climate & thermal, glazing limits with bilinear interpolation, and residential natural light sizing. |
+| 🏠 **[Homeowner Tools](https://adpolyline.com/homeowner-tools)** | The same code questions, answered in plain language for people who aren't designers. |
 
 > ⚠️ Tools are aids, not legal certifications. The governing by-law and the Ontario Building Code prevail.
 
